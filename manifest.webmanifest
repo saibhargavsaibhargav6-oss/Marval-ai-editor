@@ -1,0 +1,9 @@
+{
+  "name": "MARVAL AI EDITOR",
+  "short_name": "MARVAL Editor",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090b16",
+  "theme_color": "#090b16",
+  "description": "Chat-controlled video editing starter app"
+}
